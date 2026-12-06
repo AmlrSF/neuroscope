@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+node_modules/
+.next/
+data/raw/images/*/
+data/processed/*
+!data/processed/.gitkeep
+backend/ml/artifacts/*
+!backend/ml/artifacts/.gitkeep
+backend/storage/
+reports/*
+!reports/.gitkeep

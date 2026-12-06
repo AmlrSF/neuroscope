@@ -1,0 +1,3 @@
+# MRI model. Install AFTER requirements.txt. See README for CPU-only wheels.
+torch>=2.2
+torchvision>=0.17

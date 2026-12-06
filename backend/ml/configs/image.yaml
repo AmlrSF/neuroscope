@@ -1,0 +1,12 @@
+seed: 42
+architecture: resnet18        # resnet18 | efficientnet_b0
+pretrained: true              # ImageNet weights (downloaded on first run; needs internet)
+image_size: 224
+epochs: 20
+batch_size: 32
+learning_rate: 0.0003
+weight_decay: 0.0001
+early_stopping_patience: 5
+num_workers: 0                # 0 = no helper processes (safest on Windows)
+val_fraction_folds: 7         # ~1/7 of data each for val and test (about 71/14/14)
+class_names: [NonDemented, VeryMildDemented, MildDemented, ModerateDemented]
